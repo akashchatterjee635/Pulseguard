@@ -4,7 +4,7 @@
 
 **Accenture Innovation Challenge 2026 · Round 2 · Problem Track 2 (PatientTriage.ai)**
 
-**Repository:** `https://github.com/Vedant1e9/Pulseguard`
+**Repository:** `https://github.com/akashchatterjee635/Pulseguard`
 **Run it:** `pip install -r requirements.txt && streamlit run app.py` — no download step, no training step, ~2.5 s to first screen.
 
 > ⚕️ A research prototype for demonstration. It does not diagnose, does not treat, and must not replace assessment by a qualified clinician. No prospective or regulatory validation has been performed.
@@ -225,5 +225,5 @@ Stated here rather than left to be discovered.
 
 ---
 
-**Team:** PulseGuard — Vedant Sewatkar ([@Vedant1e9](https://github.com/Vedant1e9))
-**Repository:** https://github.com/Vedant1e9/Pulseguard
+**Team:** PulseGuard — Akash Chatterjee ([@akashchatterjee635](https://github.com/akashchatterjee635))
+**Repository:** https://github.com/akashchatterjee635/Pulseguard
